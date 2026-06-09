@@ -1,0 +1,10 @@
+From: "Microsoft Support" <alerts@micr0soft-support.example>
+Reply-To: helpdesk@secure-login.example
+Subject: Urgent: Verify your account password today
+Authentication-Results: mx.example.net; spf=fail smtp.mailfrom=micr0soft-support.example; dkim=fail header.d=micr0soft-support.example; dmarc=fail action=quarantine header.from=micr0soft-support.example
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+Your mailbox will be suspended unless you verify your password immediately.
+Open the secure portal now:
+https://secure-login.example/verify

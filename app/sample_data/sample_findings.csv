@@ -1,0 +1,3 @@
+source_tool,source_id,title,description,severity,asset,asset_type,file_path,rule_id,category,detected_at
+GitHub Advanced Security,GHAS-001,Hardcoded credential detected,Potential credential committed to repository,high,api-service,repository,src/settings.py,secret-scanning,secret_scanning,2026-03-20T12:00:00Z
+IaC Scanner,IAC-101,Public storage account,Storage account allows public blob access,medium,storage-prod,cloud_resource,infra/main.tf,AZR-Storage-001,cloud_misconfiguration,2026-03-21T08:30:00Z

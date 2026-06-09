@@ -1,0 +1,10 @@
+Analyze the following normalized security finding and produce an analyst-ready triage response.
+
+Requirements:
+- Explain the issue in plain English.
+- Suggest priority pragmatically.
+- Flag likely false positives when appropriate.
+- Do not auto-close or suppress the finding.
+
+Evidence:
+{evidence_json}

@@ -1,0 +1,9 @@
+Analyze the following phishing evidence and produce a triage result.
+
+Requirements:
+- Focus on sender trust, reply-to mismatch, authentication results, lure language, URL risk, and brand impersonation.
+- Keep the summary concise and actionable.
+- The analyst recommendation must preserve human review and avoid automated containment instructions.
+
+Evidence:
+{evidence_json}
